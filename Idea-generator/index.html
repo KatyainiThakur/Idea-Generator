@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IdeaFlow Pro | Infinite Project Engine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-wrapper">
+        <nav class="sidebar">
+            <div class="logo">💡 IdeaFlow <span>PRO</span></div>
+            <div class="category-list">
+                <p class="sidebar-label">CATEGORIES</p>
+                <button class="cat-btn active" data-cat="tech">💻 Tech Projects</button>
+                <button class="cat-btn" data-cat="startup">🚀 Startup Ideas</button>
+                <button class="cat-btn" data-cat="content">🎬 Content Creation</button>
+                <button class="cat-btn" data-cat="study">📚 Study Topics</button>
+                
+                <p class="sidebar-label" style="margin-top: 30px;">PERSONAL</p>
+                <button class="cat-btn fav-nav-btn" id="view-favs">⭐ Saved Ideas</button>
+            </div>
+        </nav>
+
+        <main id="main-gen" class="content-area">
+            <div class="tier-selector">
+                <button class="tier-btn active" data-tier="basic">Basic</button>
+                <button class="tier-btn" data-tier="medium">Medium</button>
+                <button class="tier-btn" data-tier="pro">Pro</button>
+            </div>
+
+            <div class="idea-card">
+                <div class="card-header">
+                    <span id="display-cat" class="badge">TECH</span>
+                    <span id="display-tier" class="diff-tag">BASIC LEVEL</span>
+                </div>
+                
+                <h1 id="idea-title">Press Generate to Start</h1>
+                <p id="idea-desc">Your next big project blueprint will appear here.</p>
+
+                <div class="info-section">
+                    <h3>🛠️ Implementation Roadmap</h3>
+                    <ul id="roadmap-list" class="roadmap-list">
+                        <li>Select a tier and hit generate...</li>
+                    </ul>
+                </div>
+
+                <div class="info-section">
+                    <h3>🔧 Recommended Tech Stack</h3>
+                    <div id="stack-tags" class="tags-container"></div>
+                </div>
+            </div>
+
+            <div class="action-bar">
+                <button id="gen-btn" class="primary-btn">Generate New Idea</button>
+                <button id="save-btn" class="secondary-btn">⭐ Save to Favorites</button>
+            </div>
+        </main>
+
+        <main id="fav-screen" class="content-area hidden">
+            <div class="header-row">
+                <h1>⭐ Your Saved Ideas</h1>
+                <button id="back-to-gen" class="text-link">← Back to Generator</button>
+            </div>
+            <div id="fav-grid" class="fav-grid"></div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
